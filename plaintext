@@ -1,0 +1,9 @@
+SYLPF.AI/
+├── core/                # Lógica principal (ia_sylpf.py, main.py, etc)
+├── gui/                 # Interface gráfica (sylpf_gui.py, interface.py)
+├── avatar/              # Avatar 2D/3D (avatar.py, avatar_visual.py)
+├── config/              # Arquivos de configuração JSON
+├── install/             # Scripts BAT/PS1 de instalação
+├── assets/              # Imagens, ícones, modelos 3D (.blend)
+├── docs/                # README, manuais, diagnósticos
+└── tests/               # Testes e debug
