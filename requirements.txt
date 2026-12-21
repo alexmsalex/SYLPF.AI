@@ -1,0 +1,10 @@
+tkinter
+pyttsx3
+pandas
+tensorflow
+torch
+skit-learn
+speechrecognition
+pyaudio
+requests
+json
